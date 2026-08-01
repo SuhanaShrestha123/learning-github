@@ -8,7 +8,7 @@ Welcome to my first GitHub repository.
 
 - 👩 Name: Suhana Shrestha
 - 💻 Learning: Python, Git, and GitHub
-- 🎯 Goal: Study Computer Science in Germany
+- 🎯 Goal: To become a software developer.
 - 🌱 Currently improving my programming skills every day.
 
 Thank you for visiting my repository!
